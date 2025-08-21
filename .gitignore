@@ -1,0 +1,65 @@
+## Compilados ##
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+out/
+
+## Pacotes ##
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+*.dll
+*.exe
+*.pdb
+
+# Evitar salvar pacotes restauráveis
+*.nuget/
+*.nuget.props
+*.nuget.targets
+
+## Arquivos temporários ##
+*.tmp
+*.temp
+*.log
+*.vspscc
+*.vssscc
+*.user
+*.suo
+*.cache
+*.dbmdl
+*.bak
+*.Backup
+*.swp
+
+## VS Code ##
+.vscode/
+
+## Visual Studio ##
+.vs/
+*.ide
+*.userosscache
+*.userprefs
+
+## Configurações locais ##
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+## Testes ##
+TestResults/
+*.coverage
+*.coveragexml
+*.testlog
+*.trx
+
+## Publicação ##
+publish/
+wwwroot/lib/
+node_modules/
+bower_components/
+
+## Outros ##
+*.DS_Store
+Thumbs.db
