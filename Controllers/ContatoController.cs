@@ -37,5 +37,55 @@ namespace ProjetoMVC.Controllers
             }
             return View(contato);
         }
+
+        public IActionResult Editar(int id)
+        {
+            var contato = _context.Contatos.Find(id);
+            if (contato == null)
+            {
+                return RedirectToAction(nameof(Index));
+            }
+            return View(contato);
+        }
+        [HttpPost]
+        public IActionResult Editar(Contato contato)
+        {
+            if (ModelState.IsValid)
+            {
+                _context.Contatos.Update(contato);
+                _context.SaveChanges();
+                return RedirectToAction(nameof(Index));
+            }
+            return View(contato);
+        }
+
+        public IActionResult Detalhes(int id)
+        {
+            var contato = _context.Contatos.Find(id);
+            if (contato == null)
+            {
+                return RedirectToAction(nameof(Index));
+            }
+            return View(contato);
+        }
+
+        public IActionResult Deletar(int id)
+        {
+            var contato = _context.Contatos.Find(id);
+            if (contato == null)
+            {
+                return RedirectToAction(nameof(Index));
+            }
+            return View(contato);
+        }
+        
+        [HttpPost]
+        public IActionResult Deletar(Contato contato)
+        {
+            _context.Contatos.Remove(contato);
+            _context.SaveChanges();
+            return RedirectToAction(nameof(Index));
+        }
+
     }
 }
